@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>동탄 입주 전 안내 | K-HOSTEL GROUP</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+:root{
+  --carrot-primary:#FF4D00;--carrot-primary-pressed:#FF7224;--carrot-ink-text:#C24A00;
+  --carrot-soft:#FFEADD;--carrot-subtle:#FFF2EC;--carrot-line:#FFC8A6;
+  --background:#F2F3F6;--surface:#FFFFFF;--surface-subtle:#F7F8FA;
+  --border-subtle:#EAEBEE;--border-strong:#D1D3D8;
+  --text-primary:#212124;--text-secondary:#4D5159;--text-muted:#868B94;--text-disabled:#ADB1BA;
+  --header-bg:#212124;--inverse:#1A1C20;
+  --danger:#E8174F;--danger-bg:#FFE1E6;--success:#0A8F94;--success-bg:#E0F5F5;
+  --info:#0A84D6;--info-bg:#E6F6FD;--info-badge:#D6EEFC;--info-line:#9FD3F5;
+  --warning:#C24A00;--warning-bg:#FFEADD;
+  --font-sans:"Inter","Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --ring:inset 0 0 0 1px #D1D3D8;--shadow-line:inset 0 0 0 1px #EAEBEE;
+  --shadow-sticky:0 -2px 4px rgba(0,0,0,.06);
+  --shadow-float:0 5px 10px rgba(0,0,0,.05),0 15px 25px rgba(0,0,0,.07);
+  --shadow-overlay:0 10px 20px rgba(0,0,0,.08),0 25px 50px rgba(0,0,0,.12);
+  --ease:cubic-bezier(.4,0,.2,1);--ease-out:cubic-bezier(0,0,.2,1);
+  --header-h:64px;--nav-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + var(--nav-h) + 32px);-webkit-text-size-adjust:100%}
+body{font-family:var(--font-sans);background:var(--background);color:var(--text-primary);font-size:16px;line-height:1.75;letter-spacing:-.02em;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:none;box-shadow:0 0 0 2px #fff,0 0 0 4px #212124;border-radius:8px}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#D1D3D8;border:3px solid transparent;background-clip:content-box;border-radius:9999px}
+
+svg.ic{width:1em;height:1em;flex:none;display:inline-block;vertical-align:middle}
+/* Header */
+.header{position:sticky;top:0;z-index:30;height:var(--header-h);background:var(--header-bg);color:#fff}
+.header-in{max-width:880px;margin:0 auto;height:100%;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{font-weight:700;font-size:15px;letter-spacing:0}
+.brand-div{width:1px;height:14px;background:rgba(255,255,255,.3)}
+.brand-sub{font-size:14px;font-weight:600;color:rgba(255,255,255,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbtn{height:40px;padding:0 12px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#fff;transition:background .15s var(--ease);white-space:nowrap}
+.hbtn:hover{background:rgba(255,255,255,.12)}
+.hbtn svg.ic{font-size:20px}
+
+/* Step nav */
+.stepnav{position:sticky;top:var(--header-h);z-index:25;background:var(--surface);box-shadow:inset 0 -1px 0 var(--border-subtle)}
+.stepnav-in{max-width:880px;margin:0 auto;height:var(--nav-h);display:flex;align-items:center;gap:8px;padding:0 16px;overflow-x:auto;scrollbar-width:none}
+.stepnav-in::-webkit-scrollbar{display:none}
+.chip{flex:none;height:36px;padding:0 14px;border-radius:9999px;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--text-secondary);box-shadow:var(--ring);transition:all .15s var(--ease);background:var(--surface)}
+.chip:hover{background:var(--surface-subtle)}
+.chip .n{font-size:12px;color:var(--text-muted)}
+.chip.on{background:var(--carrot-soft);color:var(--carrot-ink-text);box-shadow:inset 0 0 0 1.5px var(--carrot-primary)}
+.chip.on .n{color:var(--carrot-ink-text)}
+.progress{height:3px;background:var(--border-subtle)}
+.progress span{display:block;height:100%;width:0;background:var(--carrot-primary);transition:width .15s var(--ease)}
+
+/* Layout */
+main{max-width:880px;margin:0 auto;padding:48px 16px 0}
+.hero{margin-bottom:48px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:6px;background:var(--surface);box-shadow:var(--ring);font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:16px}
+h1{font-size:32px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
+h1 em{font-style:normal;color:var(--carrot-ink-text)}
+.lead{margin-top:12px;color:var(--text-secondary)}
+.addr{margin-top:16px;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--text-secondary);font-weight:600}
+.addr svg.ic{font-size:20px;color:var(--text-muted)}
+
+.card{background:var(--surface);border-radius:14px;padding:28px;margin-bottom:20px}
+.card-title{font-size:18px;font-weight:700;line-height:1.5;display:flex;align-items:center;gap:8px}
+.card-desc{font-size:14px;color:var(--text-secondary);margin-top:4px;line-height:1.6}
+
+.section{padding-top:64px}
+.sec-head{margin-bottom:20px}
+.sec-step{display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 8px;border-radius:4px;background:var(--text-primary);color:#fff;font-size:12px;font-weight:700;letter-spacing:0;margin-bottom:12px}
+.sec-step.after{background:var(--surface);color:var(--text-secondary);box-shadow:var(--ring)}
+h2{font-size:24px;line-height:1.4;font-weight:700}
+.sec-desc{margin-top:8px;color:var(--text-secondary)}
+
+/* Choice group (my step) */
+.choice{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.choice button{min-height:64px;border-radius:12px;box-shadow:var(--ring);background:var(--surface);padding:10px 12px;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:all .15s var(--ease)}
+.choice button:hover{background:var(--surface-subtle)}
+.choice button b{font-size:15px;font-weight:700;line-height:1.4}
+.choice button span{font-size:13px;color:var(--text-muted);line-height:1.4}
+.choice button.on{background:var(--carrot-soft);box-shadow:inset 0 0 0 1.5px var(--carrot-primary)}
+.choice button.on span{color:var(--carrot-ink-text)}
+
+/* Journey */
+.journey{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:20px;position:relative}
+.journey li{position:relative;padding:0 8px 0 0}
+.journey .dot{width:28px;height:28px;border-radius:9999px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--border-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;position:relative;z-index:1}
+.journey li::before{content:"";position:absolute;top:13px;left:28px;right:0;height:2px;background:var(--border-subtle)}
+.journey li:last-child::before{display:none}
+.journey li.done .dot{background:var(--text-primary);color:#fff;box-shadow:none}
+.journey li.done::before{background:var(--text-primary)}
+.journey.j3{grid-template-columns:repeat(3,1fr)}
+.journey li.cur .dot{background:var(--carrot-primary);color:#fff;box-shadow:none}
+.journey b{display:block;margin-top:12px;font-size:15px;line-height:1.4}
+.journey p{font-size:13px;color:var(--text-muted);line-height:1.6;margin-top:4px}
+.journey a{display:block;border-radius:8px}
+
+/* Buttons */
+.btn{height:52px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:600;transition:all .15s var(--ease);white-space:nowrap}
+.btn svg.ic{font-size:20px}
+.btn-primary{background:var(--carrot-primary);color:#fff}
+.btn-primary:hover{background:var(--carrot-primary-pressed)}
+.btn-secondary{background:var(--surface);box-shadow:var(--ring)}
+.btn-secondary:hover{background:var(--surface-subtle)}
+.btn-sm{height:44px;font-size:15px;padding:0 16px}
+.btn-block{width:100%}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.btn-row .btn{flex:1 1 200px}
+
+/* Info list */
+.kv{display:grid;grid-template-columns:120px 1fr;row-gap:0;margin-top:16px}
+.kv dt,.kv dd{padding:14px 0;border-top:1px solid var(--border-subtle);font-size:15px}
+.kv dt{font-size:14px;font-weight:600;color:var(--text-secondary)}
+.kv dd{font-weight:600}
+.kv dd small{display:block;font-size:13px;font-weight:400;color:var(--text-muted)}
+
+/* Note */
+.note{border-radius:12px;padding:18px 20px;font-size:15px;line-height:1.7;background:var(--info-bg);box-shadow:inset 0 0 0 1px var(--info-line);display:flex;gap:10px}
+.note svg.ic{font-size:20px;color:var(--info);flex:none;margin-top:3px}
+.note.warn{background:var(--warning-bg);box-shadow:inset 0 0 0 1px var(--carrot-line)}
+.note.warn svg.ic{color:var(--warning)}
+.note b{font-weight:700}
+
+/* Media */
+.media{position:relative;border-radius:12px;overflow:hidden;background:var(--surface-subtle);cursor:zoom-in}
+.media img{width:100%;height:100%;object-fit:cover;transition:transform .25s var(--ease)}
+.media:hover img{transform:scale(1.02)}
+.media figcaption{position:absolute;left:8px;bottom:8px;height:24px;padding:0 8px;border-radius:6px;background:rgba(26,28,32,.75);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+
+/* Tower legend */
+.towers{display:flex;gap:8px;margin-top:16px}
+.tower{flex:1;border-radius:12px;box-shadow:var(--ring);padding:12px;text-align:center}
+.tower b{display:block;font-size:20px;line-height:1.2}
+.tower span{font-size:13px;color:var(--text-muted)}
+.example{margin-top:12px;border-radius:12px;background:var(--surface-subtle);padding:14px 16px;font-size:15px}
+.example .code{font-weight:700}
+.example .tok{display:inline-flex;align-items:center;height:28px;padding:0 8px;border-radius:6px;background:var(--surface);box-shadow:var(--ring);font-weight:700;margin:0 2px}
+.example .tok.o{background:var(--carrot-soft);box-shadow:inset 0 0 0 1px var(--carrot-line);color:var(--carrot-ink-text)}
+
+/* Table */
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th{font-size:13px;font-weight:600;color:var(--text-secondary);text-align:left;padding:0 0 10px}
+td{height:52px;border-top:1px solid var(--border-subtle);font-size:15px;padding:10px 0;vertical-align:middle}
+td.r,th.r{text-align:right}
+td.r{font-weight:700;font-variant-numeric:tabular-nums}
+
+/* Code box (password / account) */
+.secret{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:12px;box-shadow:var(--ring);padding:14px 16px;margin-top:12px}
+.secret .val{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:0;white-space:nowrap}
+@media (max-width:400px){.secret .val{font-size:21px}}
+.secret .lab{font-size:13px;color:var(--text-muted);font-weight:600}
+.copy{height:44px;padding:0 14px;border-radius:8px;box-shadow:var(--ring);display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;background:var(--surface);transition:background .15s var(--ease);flex:none}
+.copy:hover{background:var(--surface-subtle)}
+.copy svg.ic{font-size:18px}
+.seq{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--text-secondary)}
+.seq span.k{height:28px;padding:0 10px;border-radius:6px;background:var(--surface-subtle);box-shadow:var(--shadow-line);display:inline-flex;align-items:center;font-weight:600;color:var(--text-primary)}
+.seq svg.ic{font-size:14px;color:var(--text-muted)}
+
+.cnum{width:24px;height:24px;border-radius:4px;background:var(--text-primary);color:#fff;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex:none}
+/* Numbered steps */
+.steps{list-style:none;margin-top:16px;counter-reset:s}
+.steps li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--border-subtle)}
+.steps li:first-child{border-top:0;padding-top:0}
+.steps .n{flex:none;width:24px;height:24px;border-radius:4px;background:var(--text-primary);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.steps b{display:block;font-size:15px;line-height:1.6}
+.steps p{font-size:14px;color:var(--text-secondary);line-height:1.6}
+
+/* Tabs (contract type) */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.tabs button{min-height:64px;border-radius:12px;box-shadow:var(--ring);padding:8px 10px;font-size:15px;font-weight:700;line-height:1.35;transition:all .15s var(--ease)}
+.tabs button span{display:block;font-size:13px;font-weight:600;color:var(--text-muted)}
+.tabs button:hover{background:var(--surface-subtle)}
+.tabs button.on{background:var(--carrot-soft);box-shadow:inset 0 0 0 1.5px var(--carrot-primary)}
+.tabs button.on span{color:var(--carrot-ink-text)}
+.panel{margin-top:20px;border-radius:12px;background:var(--surface-subtle);padding:20px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.send{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--text-secondary)}
+.send svg.ic{font-size:18px}
+.badge{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:6px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.badge.neutral{background:var(--surface);box-shadow:var(--ring);color:var(--text-secondary)}
+.badge.done{background:var(--success-bg);color:var(--success)}
+.checks{list-style:none;margin-top:12px}
+.checks label{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 0;cursor:pointer;font-size:15px;border-top:1px solid var(--border-subtle)}
+.checks li:first-child label{border-top:0}
+.checks input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:6px;box-shadow:inset 0 0 0 1.5px var(--border-strong);background:var(--surface);flex:none;display:grid;place-content:center;transition:all .15s var(--ease);cursor:pointer}
+.checks input:checked{background:var(--carrot-primary);box-shadow:none}
+.checks input:checked::after{content:"";width:10px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.checks input:checked + span{color:var(--text-muted);text-decoration:line-through}
+
+/* Template box */
+.tpl{margin-top:16px;border-radius:12px;box-shadow:var(--ring);overflow:hidden}
+.tpl-head{display:flex;justify-content:space-between;align-items:center;padding:10px 10px 10px 16px;background:var(--surface-subtle);box-shadow:inset 0 -1px 0 var(--border-subtle)}
+.tpl-head b{font-size:14px}
+.tpl ol{padding:12px 16px 16px 36px;font-size:15px;line-height:1.9}
+.tpl ol li::marker{font-weight:700;color:var(--text-muted)}
+.tpl ol small{color:var(--text-muted);font-size:13px}
+
+/* Timeline (fees) */
+.fees{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.fee{border-radius:12px;background:var(--surface-subtle);padding:20px}
+.fee .lab{font-size:15px;font-weight:700}
+.fee .big{font-size:28px;font-weight:700;line-height:1.2;margin-top:12px;font-variant-numeric:tabular-nums}
+.fee .big small{font-size:16px;color:var(--text-muted);font-weight:600;margin-left:2px}
+.fee p{font-size:14px;color:var(--text-secondary);margin-top:8px;line-height:1.6}
+.fee.key{background:var(--surface);box-shadow:var(--ring);position:relative;overflow:hidden}
+.fee.key::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--carrot-primary)}
+
+/* Rules */
+.rules{list-style:none;margin-top:16px}
+.rules li{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--border-subtle)}
+.rules li:first-child{border-top:0;padding-top:0}
+.rules svg.ic{font-size:20px;flex:none;margin-top:3px}
+.rules svg.ic.no{color:var(--danger)}
+.rules svg.ic.ok{color:var(--success)}
+.rules b{display:block;font-size:15px}
+.rules p{font-size:14px;color:var(--text-secondary);line-height:1.6}
+
+/* Glossary */
+.gloss{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.gl{border-radius:12px;background:var(--surface-subtle);padding:16px}
+.gl .t{font-size:14px;font-weight:600;color:var(--text-secondary)}
+.gl .e{font-size:18px;font-weight:700;margin-top:4px}
+.gl .r{margin-top:10px}
+.badge.ok{background:var(--success-bg);color:var(--success)}
+.badge.no{background:var(--danger-bg);color:var(--danger)}
+
+/* FAQ */
+.faq{margin-top:8px}
+.faq details{border-top:1px solid var(--border-subtle)}
+.faq details:first-child{border-top:0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:12px 0;font-size:16px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg.ic{font-size:20px;color:var(--text-muted);transition:transform .15s var(--ease);flex:none}
+.faq details[open] summary svg.ic{transform:rotate(180deg)}
+.faq .a{padding:0 0 20px;font-size:15px;color:var(--text-secondary);line-height:1.75}
+.faq .a b{color:var(--text-primary)}
+
+.final{text-align:center;padding:36px 28px}
+.final h2{font-size:24px}
+.final .btn-row{max-width:520px;margin:24px auto 0}
+.hours{margin-top:16px;font-size:13px;color:var(--text-muted)}
+footer{max-width:880px;margin:0 auto;padding:32px 16px 48px;font-size:13px;color:var(--text-muted);line-height:1.6}
+
+/* Bottom bar */
+.bbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);box-shadow:var(--shadow-sticky);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.bbar-in{max-width:880px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.bbar-txt{flex:1;min-width:0;font-size:13px;color:var(--text-muted);line-height:1.4}
+.bbar-txt b{display:block;font-size:15px;color:var(--text-primary)}
+.bbar .btn-primary{flex:none;min-width:220px}
+.bbar .btn-secondary{flex:none;width:52px;padding:0}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--inverse);color:#fff;font-size:15px;border-radius:12px;padding:14px 20px;opacity:0;pointer-events:none;transition:all .25s var(--ease-out);z-index:60;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast svg.ic{font-size:20px;color:var(--carrot-line)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:70;display:none;align-items:center;justify-content:center;padding:56px 16px}
+.lb.on{display:flex}
+.lb img{max-height:100%;max-width:100%;border-radius:12px;box-shadow:var(--shadow-overlay)}
+.lb-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:8px;color:#fff;display:flex;align-items:center;justify-content:center}
+.lb-x:hover{background:rgba(255,255,255,.12)}
+.lb-x svg.ic{font-size:24px}
+.lb-cap{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#fff;font-size:14px;font-weight:600}
+
+/* Reveal */
+/* 내용은 항상 보이게: 스크롤 등장 애니메이션 제거 */
+.rv{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+@media (max-width:767px){
+  main{padding-top:32px}
+  h1{font-size:28px}
+  .card{padding:20px}
+  .choice{grid-template-columns:1fr 1fr}
+  .choice button{min-height:56px}
+  .journey,.journey.j3{grid-template-columns:1fr;gap:0}
+  .journey li{display:block;position:relative;padding:0 0 20px 40px;min-height:48px}
+  .journey .dot{position:absolute;left:0;top:0}
+  .journey li::before{top:28px;left:13px;right:auto;bottom:0;width:2px;height:auto}
+  .journey b{margin-top:2px}
+  .split,.grid-2,.fees{grid-template-columns:1fr}
+  .tabs{grid-template-columns:1fr 1fr}
+  .gloss{grid-template-columns:1fr}
+  #gallery{grid-template-columns:1fr 1fr!important}
+  .kv{grid-template-columns:96px 1fr}
+  .bbar-txt{display:none}
+  .bbar .btn-primary{flex:1;min-width:0}
+  .brand-sub{display:none}
+  .brand-div{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-in">
+    <div class="brand">
+      <span class="brand-mark">K-HOSTEL GROUP</span>
+      <span class="brand-div"></span>
+      <span class="brand-sub" data-r="pageLabel"></span>
+    </div>
+    <a class="hbtn" data-link="channel" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"/></svg>채널톡 문의</a>
+  </div>
+</header>
+
+<nav class="stepnav" aria-label="단계 이동">
+  <div class="stepnav-in" id="stepnav">
+    <a class="chip" href="#visit" data-sec="visit"><span class="n">01</span>현장답사</a>
+    <a class="chip" href="#apply" data-sec="apply"><span class="n">02</span>계약 신청</a>
+    <a class="chip" href="#sign" data-sec="sign"><span class="n">03</span>계약서 날인</a>
+    <a class="chip" href="#movein" data-sec="movein"><span class="n">04</span>입주</a>
+    <a class="chip" href="#after" data-sec="after">입주 후 운영</a>
+    <a class="chip" href="#faq" data-sec="faq">자주 묻는 질문</a>
+  </div>
+  <div class="progress"><span id="prog"></span></div>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section class="hero rv">
+    <span class="eyebrow"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z"/></svg><span data-r="building"></span></span>
+    <h1>입주까지 <em>4단계</em>면 끝나요</h1>
+    <p class="lead">현장답사부터 호실 비밀번호를 받기까지, 이 페이지 하나로 차근차근 안내해 드려요.</p>
+    <p class="addr"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg><span data-r="address"></span></p>
+
+    <div class="card" style="margin-top:28px">
+      <div class="card-title">지금 어느 단계예요?</div>
+      <p class="card-desc">고르시면 바로 할 일로 이동하고, 아래 버튼도 그 단계에 맞게 바뀌어요.</p>
+      <div class="choice" id="mystep">
+        <button data-step="visit"><b>답사 전</b><span>현장답사 안내 보기</span></button>
+        <button data-step="apply"><b>답사 다녀왔어요</b><span>계약 신청서 쓰기</span></button>
+        <button data-step="sign"><b>계약서 받았어요</b><span>서류 준비하기</span></button>
+        <button data-step="movein"><b>입주일이에요</b><span>납입·비밀번호 받기</span></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">전체 흐름 한눈에 보기</div>
+      <p class="card-desc">단계마다 알림톡과 채널톡으로 따로 안내해 드려요. 놓치지 않도록 채널톡 친구 추가를 먼저 해 주세요.</p>
+      <ol class="journey" id="journey">
+        <li data-sec="visit"><a href="#visit"><span class="dot">1</span><b>샘플 호실 현장답사</b></a><p>알림톡으로 받은 기간 안에 언제든 방문해요</p></li>
+        <li data-sec="apply"><a href="#apply"><span class="dot">2</span><b>계약 신청서 작성</b></a><p>설문폼으로 계약 정보를 보내 주세요</p></li>
+        <li data-sec="sign"><a href="#sign"><span class="dot">3</span><b>계약서 날인</b></a><p>모두싸인 전자계약에 서명해요</p></li>
+        <li data-sec="movein"><a href="#movein"><span class="dot">4</span><b>호실 입주</b></a><p>계약 시작일에 납입하고 비밀번호를 받아요</p></li>
+      </ol>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-secondary" data-link="channelHome" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg>채널톡 친구 추가</a>
+        <a class="btn btn-secondary" data-link="process" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z"/></svg>계약 과정 원본 안내</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 1 -->
+  <section class="section" id="visit">
+    <div class="sec-head rv">
+      <span class="sec-step">STEP 01</span>
+      <h2>샘플 호실 현장답사</h2>
+      <p class="sec-desc">방문 일정과 호실은 알림톡으로 보내 드려요. 안내받은 기간 안이라면 시간대 상관없이 방문하실 수 있어요.</p>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg>위치</div>
+      <dl class="kv">
+        <dt>주소</dt><dd><span data-r="address"></span></dd>
+        <dt>건물</dt><dd><span data-r="building"></span><small data-r="buildingNote"></small></dd>
+      </dl>
+      <figure class="media" data-zoom style="margin-top:16px;max-width:280px;aspect-ratio:3/4"><img data-img="building" alt="동탄 스타즈호텔 프리미어 건물 외관"><figcaption>건물 외관</figcaption></figure>
+      <div class="btn-row">
+        <a class="btn btn-secondary" data-link="map" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>네이버 지도로 길찾기</a>
+        <button class="btn btn-secondary" data-copy-r="address" data-toast="주소를 복사했어요"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></svg>주소 복사</button>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm-32,80v96H136V112Zm-56,96H80V112h40Zm88,0H192V104a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8V208H48V48H208V208ZM152,72a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,72Z"/></svg>호실 가는 엘리베이터를 꼭 확인해 주세요</div>
+      <div class="split" style="margin-top:16px">
+        <figure class="media" data-zoom><img data-img="elevator" alt="스테이모어 레지던스 고객 전용 엘리베이터"><figcaption>고객 전용 엘리베이터</figcaption></figure>
+        <div>
+          <div class="example" style="margin-top:0"><div style="font-size:13px;color:var(--text-muted);font-weight:600;margin-bottom:6px">이 엘리베이터를 타세요</div><span class="tok o">스테이모어 레지던스 고객 전용</span></div>
+          <div class="note warn" style="margin-top:12px"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm-8,56a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm8,104a12,12,0,1,1,12-12A12,12,0,0,1,128,184Z"/></svg><div>맞은편 <b>호텔용 엘리베이터는 카드키가 있어야 해서</b> 이용할 수 없어요.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M237.33,106.21,61.41,41l-.16-.05A16,16,0,0,0,40.9,61.25a1,1,0,0,0,.05.16l65.26,175.92A15.77,15.77,0,0,0,121.28,248h.3a15.77,15.77,0,0,0,15-11.29l.06-.2,21.84-78,78-21.84.2-.06a16,16,0,0,0,.62-30.38ZM149.84,144.3a8,8,0,0,0-5.54,5.54L121.3,232l-.06-.17L56,56l175.82,65.22.16.06Z"/></svg>오시는 길</div>
+      <p class="card-desc">차량이든 도보든 지도의 빨간 선을 따라 안쪽으로 들어오시면 왼쪽에 정문 입구(노란 원), 오른쪽에 주차장 입구(초록 원)가 보여요.</p>
+      <div class="grid-2" style="margin-top:16px">
+        <figure class="media" data-zoom><img data-img="map" alt="단지 안쪽 동선 지도"><figcaption>동선 지도</figcaption></figure>
+        <figure class="media" data-zoom><img data-img="roadview" alt="정문 입구(노랑)와 주차장 입구(초록) 로드뷰"><figcaption>정문 입구 · 주차장 입구</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="split">
+        <div>
+          <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,104H229.2L201.42,41.5A16,16,0,0,0,186.8,32H69.2a16,16,0,0,0-14.62,9.5L26.8,104H16a8,8,0,0,0,0,16h8v80a16,16,0,0,0,16,16H64a16,16,0,0,0,16-16V184h96v16a16,16,0,0,0,16,16h24a16,16,0,0,0,16-16V120h8a8,8,0,0,0,0-16ZM69.2,48H186.8l24.89,56H44.31ZM64,200H40V184H64Zm128,0V184h24v16Zm24-32H40V120H216ZM56,144a8,8,0,0,1,8-8H80a8,8,0,0,1,0,16H64A8,8,0,0,1,56,144Zm112,0a8,8,0,0,1,8-8h16a8,8,0,0,1,0,16H176A8,8,0,0,1,168,144Z"/></svg>주차 요금</div>
+          <table>
+            <thead><tr><th>구분</th><th class="r">요금</th></tr></thead>
+            <tbody id="parkingRows"></tbody>
+          </table>
+        </div>
+        <figure class="media" data-zoom><img data-img="parking" alt="주차장 입구 사진"><figcaption>주차장 입구</figcaption></figure>
+      </div>
+    </div>
+
+    
+
+    <div class="card rv">
+      <div class="split">
+        <div>
+          <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></svg>호실 불 켜는 법</div>
+          <p class="card-desc">들어가자마자 불이 안 켜져도 놀라지 마세요. 두 가지만 켜면 돼요.</p>
+          <ol class="steps">
+            <li><span class="n">1</span><div><b>차단기를 ON으로 올려요</b><p>출입구 쪽 벽 액자 뒤에 있는 차단기함이에요 (사진 빨간 원).</p></div></li>
+            <li><span class="n">2</span><div><b>메인 스위치를 눌러 ON으로 바꿔요</b><p>휴대용 조명등 옆 흰색 스위치예요 (사진 초록 원).</p></div></li>
+          </ol>
+        </div>
+        <figure class="media" data-zoom style="max-width:360px"><img data-img="breaker" alt="차단기(빨간 원)와 메인 스위치(초록 원) 위치"><figcaption>차단기 · 메인 스위치</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></svg>샘플 호실 미리보기</div>
+      <p class="card-desc">방문하시는 호실은 샘플이에요. 계약하실 호실과 위치만 다를 뿐 구성은 똑같아요.</p>
+      <div class="gallery" id="gallery" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px"></div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">답사 상세 안내가 더 필요하세요?</div>
+      <p class="card-desc">현장방문 원본 안내 페이지에서 같은 내용을 한 번 더 보실 수 있어요.</p>
+      <div class="btn-row">
+        <a class="btn btn-secondary" data-link="visit" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>현장답사 안내 페이지</a>
+        <a class="btn btn-secondary" href="#apply"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>답사 마쳤어요, 다음 단계로</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="section" id="apply">
+    <div class="sec-head rv">
+      <span class="sec-step">STEP 02</span>
+      <h2>계약 신청서 작성</h2>
+      <p class="sec-desc">추첨으로 배정된 호실 정보와 신청서 링크를 알림톡으로 보내 드려요. 답사 후 계약을 원하시면 안내된 제출일까지 신청서를 보내 주세요.</p>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">알림톡으로 받는 배정 정보</div>
+      <dl class="kv">
+        <dt>숙소명 · 호실</dt><dd>배정된 숙소와 호실</dd>
+        <dt>보증금</dt><dd>위탁운영기금<small>퇴실 시 돌려받아요</small></dd>
+        <dt>운영비</dt><dd>매달 내는 월세</dd>
+        <dt>계약 시작일</dt><dd>이날 입주해요</dd>
+        <dt>계약 기간</dt><dd>기본 1년<small>종료 2개월 전 협의해서 연장 여부를 정해요</small></dd>
+      </dl>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">작성 전에 준비하면 빨라요</div>
+      <p class="card-desc">계약 유형(본인 · 가족 명의 · 개인사업자 · 법인)에 따라 다음 단계에서 필요한 서류가 달라요. 미리 정해 두시면 막힘 없이 작성하실 수 있어요.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" data-link="form" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M227.32,73.37,182.63,28.69a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H216a8,8,0,0,0,0-16H115.32l112-112A16,16,0,0,0,227.32,73.37ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.69,147.32,64l24-24L216,84.69Z"/></svg>계약 신청서 작성하기</a>
+        <a class="btn btn-secondary" href="#sign"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z"/></svg>유형별 서류 먼저 보기</a>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-top:12px">제출을 마치셨다면 채널톡으로 회신 한 번 부탁드려요.</p>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="section" id="sign">
+    <div class="sec-head rv">
+      <span class="sec-step">STEP 03</span>
+      <h2>계약서 날인</h2>
+      <p class="sec-desc">모두싸인 전자계약서를 보내 드려요. 계약 유형에 따라 받는 곳과 첨부할 서류가 달라요.</p>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">내 계약 유형을 골라 주세요</div>
+      <div class="tabs" id="ctypeTabs"></div>
+      <div class="panel">
+        <div class="panel-head">
+          <div class="send"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.15,0L19.57,82.84a16,16,0,0,0-2.49,29.8L102,154l41.3,84.87A15.86,15.86,0,0,0,157.74,248q.69,0,1.38-.06a15.88,15.88,0,0,0,14-11.51l58.2-191.94c0-.05,0-.1,0-.15A16,16,0,0,0,227.32,28.68ZM157.83,231.85l-.05.14,0-.07-40.06-82.3,48-48a8,8,0,0,0-11.31-11.31l-48,48L24.08,98.25l-.07,0,.14,0L216,40Z"/></svg><span id="ctypeSend"></span></div>
+          <span class="badge neutral" id="ctypeProg"></span>
+        </div>
+        <ul class="checks" id="ctypeChecks"></ul>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-top:12px">체크는 이 기기에서 준비 상황을 확인하는 용도예요. 서류는 모두싸인에서 첨부해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section class="section" id="movein">
+    <div class="sec-head rv">
+      <span class="sec-step">STEP 04</span>
+      <h2>호실 입주</h2>
+      <p class="sec-desc">계약 시작일 당일에 세 가지만 하면 입주가 끝나요.</p>
+    </div>
+
+    <div class="note warn rv" style="margin-bottom:20px"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm-8,56a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm8,104a12,12,0,1,1,12-12A12,12,0,0,1,128,184Z"/></svg><div><b>가장 중요해요.</b> 입주일 당일 위탁운영기금과 월 운영비를 납입하신 뒤에 호실 비밀번호와 운영에 필요한 사항을 전달해 드려요.</div></div>
+
+    <div class="card rv">
+      <div class="card-title"><span class="cnum">1</span>위탁운영기금 · 월 운영비 납입</div>
+      <div class="secret">
+        <div><div class="lab" data-r="bankName"></div><div class="val" data-r="bankAccount"></div><div style="font-size:14px;font-weight:600;color:var(--text-secondary)" data-r="bankHolder"></div></div>
+        <button class="copy" data-copy-r="bankAccount" data-toast="계좌번호를 복사했어요"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></svg>복사</button>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><span class="cnum">2</span>채널톡으로 메시지 보내기</div>
+      <p class="card-desc">아래 양식을 복사해서 빈칸을 채운 뒤, 입금 내역 캡처와 함께 보내 주세요.</p>
+      <div class="tpl">
+        <div class="tpl-head"><b>메시지 양식</b><button class="copy" id="copyTpl"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></svg>양식 복사</button></div>
+        <ol>
+          <li>지역 / 호수 <small id="tplEx"></small></li>
+          <li>성함 <small>(수강생 성함)</small></li>
+          <li>운영 시 연락받을 연락처 <small>(공지·안내 받는 번호)</small></li>
+          <li>증빙 발행 <small>현금영수증 → 발행 받을 연락처 / 세금계산서 → 사업자등록증 첨부</small></li>
+          <li>위탁운영기금 &amp; 월 운영비 입금내역 캡처</li>
+        </ol>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-secondary" data-link="channel" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"/></svg>채널톡 열기</a>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title"><span class="cnum">3</span>비밀번호 받고 입주 완료</div>
+      <p class="card-desc">확인되면 채널톡으로 호실 비밀번호를 보내 드려요. 비밀번호를 받으면 입주가 모두 끝나요.</p>
+    </div>
+  </section>
+
+  <!-- AFTER -->
+  <section class="section" id="after">
+    <div class="sec-head rv">
+      <span class="sec-step after">입주 후</span>
+      <h2>이렇게 운영하시면 돼요</h2>
+      <p class="sec-desc">자세한 내용은 계약을 마친 뒤 따로 안내해 드려요.</p>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">운영 흐름</div>
+      <ol class="journey j3" style="margin-top:20px">
+        <li class="done"><span class="dot">1</span><b>호실 세팅</b><p>운영 가능한 숙소로 세팅해요</p></li>
+        <li class="done"><span class="dot">2</span><b>공동호스트 요청</b><p>케이호스텔그룹 리스팅에 내 에어비앤비 아이디로 요청해요</p></li>
+        <li class="done"><span class="dot">3</span><b>호실 운영</b><p>메시지, 예약, 청소 등 운영을 진행해요</p></li>
+      </ol>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">매달 내는 비용</div>
+      <p class="card-desc">두 비용 모두 채널톡 메시지로 안내해 드려요.</p>
+      <div class="fees">
+        <div class="fee key">
+          <div class="lab">월 운영비 (월세)</div>
+          <div class="big">매월 1일<small>안내</small></div>
+          <p>금액은 지역마다 달라서 개별 메시지로 안내해 드려요.</p>
+        </div>
+        <div class="fee">
+          <div class="lab">관리비</div>
+          <div class="big num">20~30<small>만 원 내외</small></div>
+          <p>다음 달 20~23일경 안내해요. 전기·수도·난방·공용관리비가 모두 포함되고, 여름·겨울에는 다소 오를 수 있어요. 실제 사용량에 따라 달라져요.</p>
+        </div>
+      </div>
+      <div class="example" style="margin-top:12px"><b>예시</b> 4월 월세는 4월 1일에, 4월 관리비는 5월 20~23일경에 안내해 드려요.</div>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">사업자 · 에어비앤비 등록 시 꼭 지켜 주세요</div>
+      <ul class="rules">
+        <li><svg class="ic no" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,128a71.69,71.69,0,0,1-15.78,44.91L83.09,71.78A71.95,71.95,0,0,1,200,128ZM56,128a71.95,71.95,0,0,0,116.91,56.22L71.78,83.09A71.69,71.69,0,0,0,56,128Zm180,0A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-20,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><div><b>생숙 개인 명의 사업자 등록은 절대 안 돼요</b></div></li>
+        <li><svg class="ic ok" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg><div><b>에어비앤비는 공동호스트로 운영해요</b><p>리스팅 소유자는 케이호스텔그룹이에요. 내 에어비앤비 아이디로 공동호스트(모든 권한) 추가를 요청해 주세요.</p></div></li>
+        <li><svg class="ic no" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,128a71.69,71.69,0,0,1-15.78,44.91L83.09,71.78A71.95,71.95,0,0,1,200,128ZM56,128a71.95,71.95,0,0,0,116.91,56.22L71.78,83.09A71.69,71.69,0,0,0,56,128Zm180,0A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-20,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><div><b>영업신고증은 에어비앤비에만 제출해 드려요</b><p>부킹닷컴 등 다른 사이트에는 제출할 수 없어요. 구청 점검 기준이 강화돼 운영 안정성과 관리를 위해서예요.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="sec-head rv">
+      <span class="sec-step after">FAQ</span>
+      <h2>들어가기 전 자주 묻는 질문</h2>
+    </div>
+
+    <div class="card rv">
+      <div class="card-title">헷갈리는 용어부터 정리해요</div>
+      <div class="gloss">
+        <div class="gl"><div class="t">위탁운영기금</div><div class="e">월세 보증금</div><div class="r"><span class="badge ok">퇴실 시 반환</span></div></div>
+        <div class="gl"><div class="t">운영비</div><div class="e">월세</div><div class="r"><span class="badge neutral">매월 납부</span></div></div>
+        <div class="gl"><div class="t">인수 비용</div><div class="e">호실 내 물품 구입비</div><div class="r"><span class="badge no">반환 안 됨</span></div></div>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-top:12px">인수 비용은 물품 소유권을 가져오시는 비용이라 돌려드리지 않아요.</p>
+    </div>
+
+    <div class="card rv">
+      <div class="faq">
+        <details><summary>위탁 수수료는 얼마인가요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a"><b>없어요.</b> 생숙을 계약하시면 내시는 비용은 월세와 관리비뿐이에요.</div></details>
+        <details><summary>중도 퇴실하면 패널티가 있나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">별도 패널티는 없어요. 다만 이미 내신 월세는 돌려드리지 않아요.<br>예) 4월 20일에 퇴실하셔도 남은 10일분은 반환되지 않아요.</div></details>
+        <details><summary>월세와 관리비는 얼마인가요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">월세는 지역마다 달라서 개별 메시지로 안내해 드려요. 관리비는 <b>월 20~30만 원 내외</b>이고, 여름·겨울에는 그보다 더 나올 수 있어요.</div></details>
+        <details><summary>관리비에는 어떤 항목이 들어가나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">전기세, 수도세, 난방비, 공용관리비가 모두 포함된 금액이에요. 청구는 다음 달 20~23일경이에요. (예: 10월 관리비 → 11월 20~23일경)</div></details>
+        <details><summary>계약 기간은 얼마나 되나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">호실마다 계약 기간이 달라요. 종료 2개월 전에 협의해서 연장 여부를 정해요.</div></details>
+        <details><summary>배정된 호실을 미리 방문할 수는 없나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">배정된 호실의 비밀번호는 <b>입주일 당일, 위탁운영기금(보증금)을 납부하신 뒤</b> 안내해 드려요. 그 전까지는 샘플 호실만 방문하실 수 있어요.</div></details>
+        <details><summary>생숙 진행이 어려울 것 같아요. 어떻게 해야 하나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">케이호스텔그룹 채널톡으로 문의해 주세요. <b>기회를 포기하시면 취소할 수 없으니</b> 신중하게 결정해 주세요.</div></details>
+        <details><summary>생숙을 받으면 어디까지 지원해 주시나요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">생숙 시스템 관련 문의에는 답변해 드려요. 다만 공간만 제공해 드리기 때문에 <b>운영과 보수 관련 모든 사항은 수강생분이 직접 진행하는 것이 원칙</b>이에요.</div></details>
+        <details><summary>방문한 호실과 계약할 호실이 다른가요?<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary><div class="a">네, 방문하시는 곳은 샘플 호실이에요. 계약하실 호실과 위치만 다를 뿐 구성은 똑같아요.</div></details>
+      </div>
+    </div>
+
+    <div class="card final rv">
+      <h2>궁금한 점이 남아 있다면<br>채널톡으로 편하게 물어보세요</h2>
+      <div class="btn-row">
+        <a class="btn btn-secondary" data-link="channel" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"/></svg>채널톡 문의</a>
+        <a class="btn btn-primary" data-link="form" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M227.32,73.37,182.63,28.69a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H216a8,8,0,0,0,0-16H115.32l112-112A16,16,0,0,0,227.32,73.37ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.69,147.32,64l24-24L216,84.69Z"/></svg>계약 신청서 작성</a>
+      </div>
+      <p class="hours">상담 시간 평일 10:00 ~ 17:00</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>(주)케이호스텔그룹 · <span data-r="pageLabel"></span></div>
+  <div>이 페이지는 안내를 받으신 분께만 전달되는 페이지예요. 외부로 공유하지 말아 주세요.</div>
+</footer>
+
+<div class="bbar">
+  <div class="bbar-in">
+    <div class="bbar-txt"><b id="bbarTitle"></b><span id="bbarSub"></span></div>
+    <a class="btn btn-secondary" data-link="channel" target="_blank" rel="noopener" aria-label="채널톡 문의"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM84,116a12,12,0,1,0,12,12A12,12,0,0,0,84,116Zm88,0a12,12,0,1,0,12,12A12,12,0,0,0,172,116Zm60,12A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"/></svg></a>
+    <a class="btn btn-primary" id="bbarBtn"><svg class="ic" id="bbarIcon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"></svg><span id="bbarLabel"></span></a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg><span></span></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="lb-x" id="lbx" aria-label="닫기"><svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></button>
+  <img id="lbimg" alt="">
+  <div class="lb-cap" id="lbcap"></div>
+</div>
+
+<script>
+/* ===== 지역별 설정 — 동탄 페이지는 이 블록만 바꾸면 돼요 ===== */
+const REGION = {"key": "dongtan", "pageLabel": "동탄 입주 전 안내", "building": "동탄 스타즈호텔 프리미어", "buildingNote": "호실은 스테이모어 레지던스 고객 전용 엘리베이터로 올라가요", "address": "경기 화성시 반송동 94, 스타즈호텔 프리미어", "tplExample": "동탄 / 0000호", "links": {"visit": "https://m.site.naver.com/2kV0F", "map": "https://map.naver.com/p/search/경기%20화성시%20반송동%2094%20스타즈호텔%20프리미어"}, "parking": [["회차 (20분 이내)", "무료"], ["초과 10분당", "1,000원"], ["일일 최대", "60,000원"]], "gallery": [["room1", "방 전경"], ["room2", "창가 쪽"], ["room3", "현관 쪽에서 본 방"], ["room4", "베란다"], ["storage", "수납장"], ["kitchen", "주방 · 세탁기"], ["bath", "화장실"]], "images": {"building": "images/building.jpg", "map": "images/map.jpg", "roadview": "images/roadview.jpg", "parking": "images/parking.jpg", "elevator": "images/elevator.jpg", "breaker": "images/breaker.jpg", "room1": "images/room1.jpg", "room2": "images/room2.jpg", "room3": "images/room3.jpg", "room4": "images/room4.jpg", "storage": "images/storage.jpg", "kitchen": "images/kitchen.jpg", "bath": "images/bath.jpg"}};
+
+const COMMON = {
+  links:{
+    form:"https://forms.gle/YoNFyB28oidpqHLP7",
+    process:"http://m.site.naver.com/26GEC",
+    channel:"http://pf.kakao.com/_xaxjtSn/chat",
+    channelHome:"http://pf.kakao.com/_xaxjtSn"
+  },
+  bankName:"수협은행",
+  bankAccount:"2060-0096-9957",
+  bankHolder:"예금주 (주)케이호스텔그룹",
+  contractTypes:[
+    {k:"self",t:"개인",s:"본인 계약",send:"계약자 연락처로 계약서를 보내 드려요",docs:["수강생 본인 신분증","정산 받을 계좌 통장 사본"]},
+    {k:"family",t:"개인",s:"가족 명의 계약",send:"가족 연락처로 계약서를 보내 드려요",docs:["수강생(본인) 신분증","계약자(가족) 신분증","가족관계증명서 또는 위임장","정산 받을 계좌 통장 사본"]},
+    {k:"biz",t:"개인사업자",s:"대표자 계약",send:"대표자 연락처로 계약서를 보내 드려요",docs:["수강생(본인) 신분증","사업자등록증","정산 받을 계좌 통장 사본"]},
+    {k:"corp",t:"법인",s:"대표자 계약",send:"신청서에 적은 이메일로 계약서를 보내 드려요",docs:["사업자등록증","법인등기부등본","법인인감증명서","대표자 신분증","정산 받을 계좌 통장 사본"]}
+  ]
+};
+const D = Object.assign({}, COMMON, REGION, {links:Object.assign({}, COMMON.links, REGION.links)});
+
+/* bind text */
+document.title = D.pageLabel + " | K-HOSTEL GROUP";
+document.querySelectorAll("[data-r]").forEach(el=>{el.textContent = D[el.dataset.r] ?? ""});
+document.querySelectorAll("[data-link]").forEach(el=>{el.href = D.links[el.dataset.link]});
+document.querySelectorAll("[data-img]").forEach(el=>{el.src = D.images[el.dataset.img]});
+document.getElementById("tplEx").textContent = "예) " + D.tplExample;
+document.getElementById("parkingRows").innerHTML = D.parking.map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1]}</td></tr>`).join("");
+document.getElementById("gallery").innerHTML = D.gallery.map(g=>`<figure class="media" data-zoom style="aspect-ratio:4/3"><img src="${D.images[g[0]]}" alt="${g[1]}"><figcaption>${g[1]}</figcaption></figure>`).join("");
+
+/* toast */
+const toast = document.getElementById("toast"); let tt;
+function showToast(msg){toast.querySelector("span").textContent = msg; toast.classList.add("on"); clearTimeout(tt); tt = setTimeout(()=>toast.classList.remove("on"),3000)}
+async function copyText(t,msg){
+  try{await navigator.clipboard.writeText(t)}catch(e){
+    const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(_){}ta.remove();
+  }
+  showToast(msg);
+}
+document.querySelectorAll("[data-copy-r]").forEach(b=>b.addEventListener("click",()=>copyText(D[b.dataset.copyR], b.dataset.toast)));
+document.getElementById("copyTpl").addEventListener("click",()=>{
+  const t = `1. 지역 / 호수 : ${D.tplExample}\n2. 성함 : \n3. 운영 시 연락받을 연락처 : \n4. 증빙 발행 : 현금영수증(발행 받을 연락처: ) / 세금계산서(사업자등록증 첨부)\n5. 위탁운영기금 & 월 운영비 입금내역 캡처 첨부`;
+  copyText(t,"메시지 양식을 복사했어요");
+});
+
+/* contract type tabs */
+const tabsEl = document.getElementById("ctypeTabs");
+let saved = {}; try{saved = JSON.parse(localStorage.getItem("kh_docs_"+D.key)||"{}")}catch(e){}
+function saveDocs(){try{localStorage.setItem("kh_docs_"+D.key, JSON.stringify(saved))}catch(e){}}
+let curType = saved._type || "self";
+function renderType(){
+  tabsEl.innerHTML = D.contractTypes.map(c=>`<button class="${c.k===curType?'on':''}" data-k="${c.k}" aria-pressed="${c.k===curType}">${c.t}<span>${c.s}</span></button>`).join("");
+  const c = D.contractTypes.find(x=>x.k===curType);
+  document.getElementById("ctypeSend").textContent = c.send;
+  const st = saved[c.k] || [];
+  document.getElementById("ctypeChecks").innerHTML = c.docs.map((d,i)=>`<li><label><input type="checkbox" data-i="${i}" ${st[i]?'checked':''}><span>${d}</span></label></li>`).join("");
+  updProg();
+}
+function updProg(){
+  const c = D.contractTypes.find(x=>x.k===curType); const st = saved[c.k]||[];
+  const n = c.docs.filter((_,i)=>st[i]).length; const p = document.getElementById("ctypeProg");
+  p.textContent = n===c.docs.length ? "서류 준비 완료" : `준비 ${n} / ${c.docs.length}`;
+  p.className = "badge " + (n===c.docs.length ? "done" : "neutral");
+}
+tabsEl.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; curType=b.dataset.k; saved._type=curType; saveDocs(); renderType()});
+document.getElementById("ctypeChecks").addEventListener("change",e=>{
+  const c = curType; saved[c] = saved[c]||[]; saved[c][+e.target.dataset.i] = e.target.checked; saveDocs(); updProg();
+});
+renderType();
+
+/* my step + bottom bar */
+const CTA = {
+  visit:{t:"STEP 01 · 현장답사",s:"알림톡 기간 안에 언제든 방문하세요",l:"현장답사 안내 보기",i:"ph-map-pin",href:"#visit"},
+  apply:{t:"STEP 02 · 계약 신청서",s:"안내된 제출일까지 보내 주세요",l:"계약 신청서 작성하기",i:"ph-pencil-simple-line",href:D.links.form,ext:true},
+  sign:{t:"STEP 03 · 계약서 날인",s:"유형별 서류를 미리 준비해요",l:"내 서류 확인하기",i:"ph-list-checks",href:"#sign"},
+  movein:{t:"STEP 04 · 입주",s:"납입 후 채널톡으로 메시지를 보내요",l:"납입 계좌 · 양식 보기",i:"ph-key",href:"#movein"}
+};
+const ICONS = {"map-pin": "<path d=\"M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z\"/>", "pencil-simple-line": "<path d=\"M227.32,73.37,182.63,28.69a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H216a8,8,0,0,0,0-16H115.32l112-112A16,16,0,0,0,227.32,73.37ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.69,147.32,64l24-24L216,84.69Z\"/>", "list-checks": "<path d=\"M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z\"/>", "key": "<path d=\"M216.57,39.43A80,80,0,0,0,83.91,120.78L28.69,176A15.86,15.86,0,0,0,24,187.31V216a16,16,0,0,0,16,16H72a8,8,0,0,0,8-8V208H96a8,8,0,0,0,8-8V184h16a8,8,0,0,0,5.66-2.34l9.56-9.57A79.73,79.73,0,0,0,160,176h.1A80,80,0,0,0,216.57,39.43ZM224,98.1c-1.09,34.09-29.75,61.86-63.89,61.9H160a63.7,63.7,0,0,1-23.65-4.51,8,8,0,0,0-8.84,1.68L116.69,168H96a8,8,0,0,0-8,8v16H72a8,8,0,0,0-8,8v16H40V187.31l58.83-58.82a8,8,0,0,0,1.68-8.84A63.72,63.72,0,0,1,96,95.92c0-34.14,27.81-62.8,61.9-63.89A64,64,0,0,1,224,98.1ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z\"/>"};
+const ORDER = ["visit","apply","sign","movein"];
+let myStep = "apply"; try{myStep = localStorage.getItem("kh_step_"+D.key) || "apply"}catch(e){}
+function setStep(k, scroll){
+  myStep = k; try{localStorage.setItem("kh_step_"+D.key,k)}catch(e){}
+  document.querySelectorAll("#mystep button").forEach(b=>{b.classList.toggle("on", b.dataset.step===k); b.setAttribute("aria-pressed", b.dataset.step===k)});
+  const idx = ORDER.indexOf(k);
+  document.querySelectorAll("#journey li").forEach((li,i)=>{li.classList.toggle("done", i<idx); li.classList.toggle("cur", i===idx)});
+  const c = CTA[k], btn = document.getElementById("bbarBtn");
+  document.getElementById("bbarTitle").textContent = c.t;
+  document.getElementById("bbarSub").textContent = c.s;
+  document.getElementById("bbarLabel").textContent = c.l;
+  document.getElementById("bbarIcon").innerHTML = ICONS[c.i.replace("ph-","")];
+  btn.href = c.href;
+  if(c.ext){btn.target="_blank";btn.rel="noopener"} else {btn.removeAttribute("target");btn.removeAttribute("rel")}
+  if(scroll){ const el=document.getElementById(k); window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 152, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }
+}
+document.getElementById("mystep").addEventListener("click",e=>{const b=e.target.closest("button"); if(b) setStep(b.dataset.step, true)});
+setStep(myStep, false);
+
+/* scrollspy + progress */
+const secs = ["visit","apply","sign","movein","after","faq"].map(id=>document.getElementById(id));
+const chips = [...document.querySelectorAll(".chip")];
+const prog = document.getElementById("prog");
+function onScroll(){
+  const y = window.scrollY + 64 + 56 + 40; let cur = null;
+  secs.forEach(s=>{ if(s.offsetTop <= y) cur = s.id });
+  chips.forEach(c=>{
+    const on = c.dataset.sec===cur;
+    if(on && !c.classList.contains("on")){ const nav=document.getElementById("stepnav"); nav.scrollTo({left: c.offsetLeft - (nav.clientWidth - c.offsetWidth)/2, behavior:"smooth"}); }
+    c.classList.toggle("on", on);
+  });
+  const h = document.documentElement.scrollHeight - innerHeight;
+  prog.style.width = (h>0 ? Math.min(100, scrollY/h*100) : 0) + "%";
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+/* lightbox */
+const lb = document.getElementById("lb"), lbimg = document.getElementById("lbimg"), lbcap = document.getElementById("lbcap"); let lastFocus;
+document.addEventListener("click",e=>{
+  const f = e.target.closest("[data-zoom]"); if(!f) return;
+  const img = f.querySelector("img"); lastFocus = f;
+  lbimg.src = img.src; lbimg.alt = img.alt; lbcap.textContent = img.alt;
+  lb.classList.add("on"); document.getElementById("lbx").focus();
+});
+function closeLb(){ lb.classList.remove("on"); if(lastFocus) lastFocus.focus && lastFocus.focus() }
+lb.addEventListener("click",e=>{ if(e.target!==lbimg) closeLb() });
+addEventListener("keydown",e=>{ if(e.key==="Escape" && lb.classList.contains("on")) closeLb() });
+document.querySelectorAll("[data-zoom]").forEach(f=>{f.tabIndex=0; f.addEventListener("keydown",e=>{if(e.key==="Enter"){f.click()}})});
+</script>
+</body>
+</html>
